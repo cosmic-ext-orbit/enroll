@@ -15,7 +15,7 @@ use cosmic::widget::{button, container, svg, text};
 use cosmic::{Apply, Element};
 
 const FPRINT_ICON: &[u8] = include_bytes!("../../resources/icons/hicolor/scalable/apps/fprint.svg");
-const STATUS_TEXT_SIZE: u16 = 16;
+const STATUS_TEXT_SIZE: u16 = 20;
 const FREEDESKTOP_FPRINT: &str = "https://fprint.freedesktop.org/";
 const OPEN_FPRINTD: &str = "https://github.com/uunicorn/open-fprintd";
 const WIKI_ARCH: &str = "https://wiki.archlinux.org/title/Fprint#Login_configuration";
@@ -224,8 +224,24 @@ impl AppModel {
         text(&self.status)
             .size(STATUS_TEXT_SIZE)
             .apply(container)
-            .width(Length::Fill)
+            .width(Length::Fixed(420.))
             .align_x(Horizontal::Center)
+            .style(|theme| container::Style {
+                background: Some(cosmic::iced::Background::Color(
+                    theme.cosmic().bg_component_color().into(),
+                )),
+                border: cosmic::iced::Border {
+                    color: theme.cosmic().bg_divider().into(),
+                    width: 3.0,
+                    radius: theme.cosmic().corner_radii.radius_m.into(),
+                },
+                shadow: cosmic::iced::Shadow {
+                    color: theme.cosmic().shade_color().into(),
+                    ..Default::default()
+                },
+                text_color: Some(theme.cosmic().accent_text_color().into()),
+                ..Default::default()
+            })
             .into()
     }
 

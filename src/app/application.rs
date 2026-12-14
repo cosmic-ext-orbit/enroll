@@ -4,7 +4,6 @@ use crate::fl;
 use crate::{
     app::{
         ContextPage, MenuAction,
-        about::about,
         finger::*,
         message::Message::{self},
         subscription::*,
@@ -16,11 +15,10 @@ use crate::{
 
 use cosmic::iced::Subscription;
 use cosmic::{
-    app::context_drawer,
     prelude::*,
     theme,
     widget::{
-        self, RcElementWrapper, button, dialog, icon,
+        self, ContextDrawer, RcElementWrapper, button, context_drawer, dialog, icon,
         menu::{self, ItemHeight, ItemWidth},
         nav_bar,
     },
@@ -65,7 +63,7 @@ impl cosmic::Application for AppModel {
         let mut app = AppModel {
             core,
             context_page: ContextPage::default(),
-            about: about(Self::APP_ID),
+            about: Self::about(Self::APP_ID),
             nav: nav_bar::Model::default(),
             theme: theme_button_model(config.app_theme),
             key_binds: super::default_key_binds(),
@@ -138,15 +136,10 @@ impl cosmic::Application for AppModel {
     }
 
     /// Display a context drawer if the context page is requested.
-    fn context_drawer(&self) -> Option<context_drawer::ContextDrawer<'_, Self::Message>> {
-        if !self.core.window.show_context {
-            return None;
-        }
-
-        Some(match self.context_page {
-            ContextPage::About => context_drawer::about(
-                &self.about,
-                |url| Message::LaunchUrl(url.to_string()),
+    fn context_drawer(&self) -> ContextDrawer<'_, Self::Message> {
+        match self.context_page {
+            ContextPage::About => context_drawer(
+                self.about_panel(),
                 Message::ToggleContextPage(ContextPage::About),
             ),
             ContextPage::Settings => context_drawer::context_drawer(
@@ -159,7 +152,7 @@ impl cosmic::Application for AppModel {
                 Message::ToggleContextPage(ContextPage::Help),
             )
             .title(fl!("help")),
-        })
+        }
     }
 
     /// Display a dialog in the center of the application window when `Some`.

@@ -12,7 +12,7 @@ use crate::fl;
 use crate::fprint_dbus::DeviceProxy;
 use cosmic::cosmic_config::CosmicConfigEntry;
 use cosmic::widget::segmented_button::{self};
-use cosmic::{Task, command};
+use cosmic::{ApplicationExt, Task, command};
 use std::sync::Arc;
 use tracing::info;
 use zbus;
@@ -157,14 +157,8 @@ impl AppModel {
         &mut self,
         context_page: ContextPage,
     ) -> Task<cosmic::Action<Message>> {
-        if self.context_page == context_page {
-            // Close the context drawer if the toggled context page is the same.
-            self.core.window.show_context = !self.core.window.show_context;
-        } else {
-            // Open the context drawer to display the requested context page.
-            self.context_page = context_page;
-            self.core.window.show_context = true;
-        }
+        self.context_page = context_page;
+        self.toggle_show_context();
         Task::none()
     }
 
