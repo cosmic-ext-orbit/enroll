@@ -1,45 +1,140 @@
-<html>
+<!doctype html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Third Party Licenses — COSMIC™ Orbit Enroll</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    />
+    <script>
+        (function () {
+            const stored = localStorage.getItem("theme");
+            if (stored === "light" || stored === "dark") {
+                document.documentElement.setAttribute("data-theme", stored);
+            }
+        })();
+    </script>
     <style>
-        @media (prefers-color-scheme: dark) {
-            body {
-                background: #333;
-                color: white;
-            }
-            a {
-                color: skyblue;
-            }
+        :root {
+            color-scheme: light dark;
+            --bg: light-dark(#f5f7fd, #121321);
+            --surface: light-dark(#ffffff, #1b1c30);
+            --line: light-dark(#cbd4e6, #333652);
+            --text: light-dark(#202641, #f4f5ff);
+            --muted: light-dark(#4d5873, #b8bdd3);
+            --blue: light-dark(#344c93, #bdd3ff);
+            --teal: light-dark(#17717a, #a0e1e4);
+            --purple: light-dark(#6d4eb8, #bea0ee);
+            --coral: light-dark(#e35b3c, #ff8b6b);
+            --code-bg: light-dark(#eef2fc, #0d0e1a);
+            --heading: "Space Grotesk", system-ui, sans-serif;
+        }
+        :root[data-theme="light"] { color-scheme: light; }
+        :root[data-theme="dark"] { color-scheme: dark; }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font: 1rem/1.6 Inter, system-ui, -apple-system, sans-serif;
+        }
+        a {
+            color: var(--blue);
+            text-underline-offset: 0.2em;
+        }
+        h1, h2, h3, h4 {
+            font-family: var(--heading);
+            line-height: 1.2;
         }
         .container {
-            font-family: sans-serif;
-            max-width: 800px;
+            width: min(56rem, calc(100% - 2.5rem));
             margin: 0 auto;
+            padding: 2.5rem 0 4rem;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--teal);
+        }
+        .back-link:hover {
+            text-decoration: underline;
         }
         .intro {
             text-align: center;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            border-radius: 1rem;
+            border: 1px solid var(--line);
+            background: linear-gradient(
+                120deg,
+                color-mix(in srgb, var(--surface) 90%, var(--teal)),
+                color-mix(in srgb, var(--surface) 90%, var(--purple))
+            );
+        }
+        .intro h1 {
+            margin: 0 0 0.5rem;
+            font-size: clamp(2rem, 5vw, 2.8rem);
+            background: linear-gradient(100deg, var(--coral), var(--purple) 55%, var(--teal));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .intro p {
+            margin: 0;
+            color: var(--muted);
+        }
+        .licenses-overview {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 0.85rem;
+            padding: 1.25rem 1.5rem 1.25rem 2.5rem;
         }
         .licenses-list {
             list-style-type: none;
             margin: 0;
             padding: 0;
+            display: grid;
+            gap: 1.25rem;
+        }
+        .license {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 0.85rem;
+            padding: 1.25rem 1.5rem;
+        }
+        .license h3 {
+            margin-top: 0;
         }
         .license-used-by {
-            margin-top: -10px;
+            margin-top: -0.5rem;
+            color: var(--muted);
         }
         .license-text {
-            max-height: 200px;
-            overflow-y: scroll;
+            max-height: 220px;
+            overflow-y: auto;
             white-space: pre-wrap;
+            background: var(--code-bg);
+            border: 1px solid var(--line);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            font-size: 0.85rem;
         }
     </style>
 </head>
 
 <body>
     <main class="container">
+        <a class="back-link" href="../index.html">&larr; Back to COSMIC Orbit Enroll</a>
         <div class="intro">
             <h1>Third Party Licenses</h1>
-            <p>This page lists the licenses of the projects used in cargo-about.</p>
+            <p>This page lists the licenses of the projects used in COSMIC™ Orbit Enroll.</p>
         </div>
     
         <h2>Overview of licenses:</h2>
