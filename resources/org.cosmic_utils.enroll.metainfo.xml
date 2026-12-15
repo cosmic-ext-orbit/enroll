@@ -150,6 +150,17 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="1.2.13" date="2026-12-15">
+      <description>
+        <p>
+          Changes:
+        </p>
+        <ul>
+          <li>Libcosmic was updated to support animations</li>
+          <li>Small translation fixes for many languages</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.2.12" date="2026-11-17">
       <description>
         <p>

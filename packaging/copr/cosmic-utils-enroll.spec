@@ -18,7 +18,7 @@
 %global __provides_exclude_from ^%{_libdir}/%{name}/.*$
 
 Name:           cosmic-utils-enroll
-Version:        1.2.12
+Version:        1.2.13
 Release:        1%{?dist}
 Summary:        GUI for fprintd fingerprint enrolling (COSMIC)
 
@@ -78,6 +78,10 @@ just rootdir=%{buildroot} install
 %{_datadir}/icons/hicolor/scalable/apps/%{appid}.svg
 
 %changelog
+* Tue Dec 15 2026 Joonas Tuomi <git@joonastuomi.fi> - 1.2.13-1
+- Libcosmic was updated to support animations
+- Small translation fixes for many languages
+
 * Tue Nov 17 2026 Joonas Tuomi <git@joonastuomi.fi> - 1.2.12-1
 - German translation by Ettore Attalan
 - Russian translation by @cgtalium

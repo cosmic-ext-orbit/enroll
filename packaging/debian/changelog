@@ -1,3 +1,10 @@
+cosmic-utils-enroll (1.2.13-1) unstable; urgency=medium
+
+  * Libcosmic was updated to support animations
+  * Small translation fixes for many languages
+
+ -- Joonas Tuomi <git@joonastuomi.fi>  Tue, 15 Dec 2026 00:39:50 +0000
+
 cosmic-utils-enroll (1.2.12-1) unstable; urgency=medium
 
   * German translation by Ettore Attalan
