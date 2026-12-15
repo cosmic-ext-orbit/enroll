@@ -114,7 +114,7 @@
   <screenshots>
     <screenshot type="default">
       <image>
-          https://media.githubusercontent.com/media/cosmic-utils/enroll/main/screenshots/registering.png
+          https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/registering.png
       </image>
       <caption>Main UI</caption>
       <caption xml:lang="cs">Hlavní UI</caption>
@@ -128,13 +128,13 @@
     </screenshot>
     <screenshot>
       <image>
-          https://media.githubusercontent.com/media/cosmic-utils/enroll/main/screenshots/about.png
+          https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/about.png
       </image>
       <caption>About page</caption>
     </screenshot>
     <screenshot>
       <image>
-          https://media.githubusercontent.com/media/cosmic-utils/enroll/main/screenshots/settings.png
+          https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/settings.png
       </image>
       <caption>Settings sidebar</caption>
       <caption xml:lang="cs">Nastavení - postranní panel</caption>
@@ -142,7 +142,7 @@
     </screenshot>
     <screenshot>
       <image>
-          https://media.githubusercontent.com/media/cosmic-utils/enroll/main/screenshots/users.png
+          https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/users.png
       </image>
       <caption>User selection</caption>
       <caption xml:lang="cs">Výběr uživatele</caption>
