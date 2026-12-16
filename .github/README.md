@@ -2,7 +2,11 @@
 
 Application for fingerprint management. Designed for COSMIC DE.
 
-![](../screenshots/registering.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../screenshots/registering-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="../screenshots/registering.png">
+  <img alt="COSMIC Orbit Enroll fingerprint registration screen" src="../screenshots/registering.png">
+</picture>
 
 ### Prerequisites
 
