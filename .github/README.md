@@ -2,6 +2,8 @@
 
 Application for fingerprint management. Designed for COSMIC DE.
 
+![](../screenshots/registering.png)
+
 ### Prerequisites
 
 Linux with a supported fingerprint scanner. [Fprintd][fprintd] or [open-fprintd][open-fprintd] installed.
