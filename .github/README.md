@@ -40,8 +40,8 @@ sudo add-apt-repository ppa:jotuel/enroll
 sudo apt update
 sudo apt install cosmic-utils-enroll
 ```
-#### <img width="25" src="https://github.com/akirakani-kei/distro-icons/blob/main/icons/nixos.png"> NixOS [![version](https://repology.org/badge/version-for-repo/nix_unstable/enroll.svg)](https://repology.org/project/enroll/versions)
-Available from [Nix unstable][nix]:
+#### <img width="25" src="https://github.com/akirakani-kei/distro-icons/blob/main/icons/nixos.png"> NixOS [![version](https://repology.org/badge/version-for-repo/nix_stable_26_11/enroll.svg?header=stable)](https://repology.org/project/enroll/versions) [![version](https://repology.org/badge/version-for-repo/nix_unstable/enroll.svg?header=unstable)](https://repology.org/project/enroll/versions)
+Available in [Nix][nix]:
 
 ```sh
   environment.systemPackages = [
@@ -56,5 +56,5 @@ Available from [Nix unstable][nix]:
 [latest-release]: /../../releases/latest
 [copr]: https://copr.fedorainfracloud.org/coprs/jwnz/Enroll/
 [launchpad]: https://launchpad.net/~jotuel/+archive/ubuntu/enroll
-[nix]: https://search.nixos.org/packages?channel=unstable&query=enroll#show=enroll
+[nix]: https://search.nixos.org/packages?query=enroll#show=enroll
 [gearlever]: https://github.com/mijorus/gearlever
