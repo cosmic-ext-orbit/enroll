@@ -542,6 +542,28 @@
                 box-shadow: 0 20px 50px rgba(12, 14, 28, 0.28);
             }
 
+            .band-media .theme-img-dark {
+                display: none;
+            }
+
+            @media (prefers-color-scheme: dark) {
+                :root:not([data-theme="light"]) .band-media .theme-img-light {
+                    display: none;
+                }
+
+                :root:not([data-theme="light"]) .band-media .theme-img-dark {
+                    display: block;
+                }
+            }
+
+            :root[data-theme="dark"] .band-media .theme-img-light {
+                display: none;
+            }
+
+            :root[data-theme="dark"] .band-media .theme-img-dark {
+                display: block;
+            }
+
             code {
                 font-family:
                     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
@@ -829,7 +851,14 @@
                     </div>
                     <div class="band-media">
                         <img
+                            class="theme-img-light"
                             src="https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/registering.png"
+                            alt="COSMIC Orbit Enroll fingerprint registration screen"
+                            loading="lazy"
+                        />
+                        <img
+                            class="theme-img-dark"
+                            src="https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/registering-dark.png"
                             alt="COSMIC Orbit Enroll fingerprint registration screen"
                             loading="lazy"
                         />
@@ -855,7 +884,14 @@
                     </div>
                     <div class="band-media">
                         <img
+                            class="theme-img-light"
                             src="https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/users.png"
+                            alt="COSMIC Orbit Enroll user and fingerprint management view"
+                            loading="lazy"
+                        />
+                        <img
+                            class="theme-img-dark"
+                            src="https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/users-dark.png"
                             alt="COSMIC Orbit Enroll user and fingerprint management view"
                             loading="lazy"
                         />
@@ -883,7 +919,14 @@ just install</code></pre>
                     </div>
                     <div class="band-media">
                         <img
+                            class="theme-img-light"
                             src="https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/settings.png"
+                            alt="COSMIC Orbit Enroll settings screen"
+                            loading="lazy"
+                        />
+                        <img
+                            class="theme-img-dark"
+                            src="https://media.githubusercontent.com/media/cosmic-ext-orbit/enroll/main/screenshots/settings-dark.png"
                             alt="COSMIC Orbit Enroll settings screen"
                             loading="lazy"
                         />
